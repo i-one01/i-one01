@@ -17,11 +17,7 @@
 
 ## Проекты
 
-- **[A/B-тест: One-Page vs Multi-Step Checkout](#)** - анализ результатов теста на 100k пользователей за 14 дней. Собрал пайплайн на Python и SQLite, провёл расчёты в SQL (оконные функции, z-тест, хи-квадрат) и вывел результаты в HTML-дашборд.  
-  *Стек: Python, SQLite, SQL, A/B-тестирование, статистика*
 
-- **[weather-cam-benchmark](#)** - классификация погодных условий (cloudy, rain, shine, sunrise) на Multi-class Weather Dataset. Обучил и сравнил `resnet18` (99.11% val accuracy) и `vit_b_16` (99.55% val accuracy).  
-  *Стек: PyTorch, Computer Vision, pandas*
 
 ## Стек
 
