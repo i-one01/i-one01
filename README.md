@@ -1,23 +1,35 @@
 <div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=i-one01&layout=pie)](https://github.com/anuraghazra/github-readme-stats)
+# Привет, я Иван
+
+**Студент | Data Analytics & DS / ML**
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=i-one01&layout=pie&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
-## Что знаю и умею:
+## Обо мне
 
-- 🐍 **Python** — уверенно: анализ данных, скрипты, основы ML
-- 📊 **ML / Data Science** — средне: pandas, scikit-learn, визуализация
-- 🗄 **SQL** — средне: запросы, работа с базами данных
-- 🔧 **Git / GitHub** — уверенно: версионирование, публикация проектов
-- 🐳 **Docker** — базово: контейнеризация учебных проектов
+Занимаюсь аналитикой данных и DS + ML. Здесь собираю свои пет-проекты, эксперименты и учебные задачи.
+- **Сейчас изучаю:** PyTorch, ML-инженерию и продуктовую аналитику
+- **Цель:** стажировка или junior-позиция в Data Analytics / DS + ML
+- **Связь:** [sosnovsky20@mail.ru](mailto:sosnovsky20@mail.ru)
 
-## Обо мне:
+## Проекты
 
-Привет! Меня зовут Иван, я студент. Изучаю ML, Data Analytics и Data Science, здесь публикую свои проекты и то что интересно.
+- **[A/B-тест: One-Page vs Multi-Step Checkout](#)** - анализ результатов теста на 100k пользователей за 14 дней. Собрал пайплайн на Python и SQLite, провёл расчёты в SQL (оконные функции, z-тест, хи-квадрат) и вывел результаты в HTML-дашборд.  
+  *Стек: Python, SQLite, SQL, A/B-тестирование, статистика*
 
--  В настоящее время изучаю: **PyTorch / NLP / ML-инженерию/Data analyze**
-- 📫 Как со мной связаться: sosnovsky20@mail.ru
+- **[weather-cam-benchmark](#)** - классификация погодных условий (cloudy, rain, shine, sunrise) на Multi-class Weather Dataset. Обучил и сравнил `resnet18` (99.11% val accuracy) и `vit_b_16` (99.55% val accuracy).  
+  *Стек: PyTorch, Computer Vision, pandas*
+
+## Стек
+
+- 🐍 **Python:** уверенно (анализ данных, написание скриптов, автоматизация, pandas, scikit-learn, основы ML)
+- 📊 **DS + ML:** средне (PyTorch, градиентный бустинг, EDA, A/B-тестирование: z-тест и хи-квадрат, метрики классификации: Precision, Recall, ROC-AUC, визуализация)
+- 🗄 **SQL:** средне (SQLite, CTE, оконные функции: `ROW_NUMBER`, `LAG`, `DENSE_RANK`, `SUM OVER`, сбор фичей для аналитики)
+- 🔧 **Git / GitHub:** уверенно (версионирование, оформление проектов)
+- 🐳 **Docker:** базово (контейнеризация учебных проектов)
 
 <div align="center">
 
