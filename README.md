@@ -17,6 +17,18 @@
 
 ## Проекты
 
+- **[ab-test-checkout](https://github.com/i-one01/ab-test-checkout)** - A/B-тест чекаута (One-Page vs Multi-Step) на 100k пользователей за 14 дней: пайплайн на Python и SQLite, z-тест, SRM и HTML-дашборд. Рост конверсии с 8.88% до 9.91% (p = 0.0011).  
+  *Стек: Python, SQLite, SQL, A/B-тесты, статистика*
+
+- **[ab-test-marketing](https://github.com/i-one01/ab-test-marketing)** - анализ маркетингового A/B-теста (588k пользователей, Kaggle): проверка гипотез, баланс по времени, логистическая регрессия с поправкой на день и час. Конверсия ad выше на 0.77 п.п. (2.555% против 1.785%, OR = 1.442).  
+  *Стек: SQLite, Python, pandas, scipy, statsmodels*
+
+- **[telco-churn-analysis](https://github.com/i-one01/telco-churn-analysis)** - анализ оттока клиентов телекома (7 043 клиента) и интерактивный дашборд в Streamlit. Выделил рисковые сегменты: помесячные контракты (43%), первый год (около 50%), fiber optic (42%).  
+  *Стек: SQLite, Python, pandas, Plotly, Streamlit*
+
+- **[mc-dropout-under-distribution-shift](https://github.com/i-one01/mc-dropout-under-distribution-shift)** - оценка калибровки и неопределённости ResNet-18 с MC Dropout на CIFAR-10 при гауссовом шуме. При сильном шуме (σ = 1.0) accuracy падает до 34.88%, а ECE растёт с 0.0366 до 0.3584.  
+  *Стек: PyTorch, torchvision, NumPy, Matplotlib*
+
 
 
 ## Стек
